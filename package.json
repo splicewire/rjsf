@@ -70,8 +70,8 @@
     "tsup": "^8.5.1",
     "typescript": "^5.7.0",
     "vitest": "^3.0.0",
-    "@schemastud/ui": "file:../../schemastud/ui",
-    "@schemastud/seam": "file:../../schemastud/seam",
-    "@schemastud/blockdoc": "file:../../schemastud/blockdoc"
+    "@schemastud/ui": "github:schemastud/js#bfd2360816396f313a5e205759a9c1cf541daa1f&path:/ui",
+    "@schemastud/seam": "github:schemastud/js#0eca2ac91985dfdc546848870fd0cfb16c54b498&path:/seam",
+    "@schemastud/blockdoc": "github:schemastud/js#189e6fdbcb2e69d52962573916f76e9dcaa0dcd5&path:/blockdoc"
   }
 }
